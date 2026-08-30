@@ -1,0 +1,19 @@
+MKTrace V0.2 - Third-Party Notices
+==================================
+
+This Windows executable bundles open-source runtime components including:
+
+- Python (Python Software Foundation License)
+- NumPy (BSD-3-Clause and included component licenses)
+- Matplotlib (Matplotlib License)
+- Pillow (HPND License)
+- PyInstaller bootloader (GPL with the PyInstaller bootloader exception)
+
+The respective projects retain all copyrights and trademarks.
+Project license information is available from:
+
+- https://www.python.org/psf/license/
+- https://numpy.org/doc/stable/license.html
+- https://matplotlib.org/stable/project/license.html
+- https://github.com/python-pillow/Pillow/blob/main/LICENSE
+- https://pyinstaller.org/en/stable/license.html
